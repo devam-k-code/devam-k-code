@@ -11,7 +11,7 @@ skills. i am interested in finance, quantitative trading and astronomy.
 ---
 **currently working on**
 
-paper trading bot
+paper trading bot and tsx analyzer
 
 ---
 **core skills**
